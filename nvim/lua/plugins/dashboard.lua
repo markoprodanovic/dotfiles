@@ -2,10 +2,9 @@ return {
   {
     "folke/snacks.nvim",
     opts = function(_, opts)
-      local art = require("ascii_art")
       opts.dashboard = opts.dashboard or {}
       opts.dashboard.preset = opts.dashboard.preset or {}
-      opts.dashboard.preset.header = art.skull
+      opts.dashboard.preset.header = require("art.hamlet")
       opts.dashboard.sections = {
         { section = "header" },
         { text = { { "Welcome Marko", hl = "SnacksDashboardDesc", align = "center" } } },
