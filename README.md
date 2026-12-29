@@ -1,11 +1,6 @@
 # Dotfiles
 
-<table>
-  <tr>
-    <td><img src="assets/rex-dashboard.png" alt="Rex with the Neovim dashboard, Rex config, btop and a shell" /></td>
-    <td><img src="assets/rex-workspace.png" alt="Rex with Neovim, Claude Code and the file browser" /></td>
-  </tr>
-</table>
+![Rex running Neovim, btop, a shell, Claude Code and the file browser](assets/banner.png)
 
 Personal config files for:
 
