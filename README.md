@@ -2,18 +2,20 @@
 
 <table>
   <tr>
-    <td><img src="assets/multi-pane-setup.png" alt="Multi-pane setup" /></td>
-    <td><img src="assets/sesh-manager.png" alt="Sesh manager" /></td>
+    <td><img src="assets/rex-dashboard.png" alt="Rex with the Neovim dashboard, Rex config, btop and a shell" /></td>
+    <td><img src="assets/rex-workspace.png" alt="Rex with Neovim, Claude Code and the file browser" /></td>
   </tr>
 </table>
 
 Personal config files for:
 
+- Rex terminal multiplexer
 - Ghostty terminal
 - tmux
 - Starship prompt
 - Sesh session manager
-- Neovim | [LazyVim](https://www.lazyvim.org/)
+- Neovim | [LazyVim](https://www.lazyvim.org/), with [generated dashboard art](tattoo/README.md)
+- LazyGit
 
 ## Installation
 
